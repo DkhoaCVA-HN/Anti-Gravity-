@@ -46,11 +46,19 @@
 | 1 | Nature & Wildlife | (A) Australia/Madagascar endemic | **Động vật có túi & thú đơn huyệt đặc hữu ít người biết của Úc** |
 | 2 | Food & Drink | (A) SEA tropical fruits | **Các loại trái cây nhiệt đới Đông Nam Á hiếm / đặc sản bản địa** |
 
-### Day 2 — 2026-12-23 *(Batch: Category 3, 4)*
-- Google Doc: *Chưa tải lên Google Drive (cần kết nối plugin `gdrive`)*
+### Day 2 — 2026-12-21 *(Batch: Category 3, 4)*
+- Google Doc: `Day 2` (ID: `1rmMq63oY0uRjOafncmzscG3wY0NcIl8UiXpKY5l06MU`) — https://docs.google.com/document/d/1rmMq63oY0uRjOafncmzscG3wY0NcIl8UiXpKY5l06MU/edit
 
 | # | Category | Sub-angle | Topic cụ thể |
 |---|----------|-----------|--------------|
-| 1 | Objects & Arts | (A) Folk/percussion instruments | **Nhạc cụ gõ dân gian truyền thống ít người biết (ngoài dàn giao hưởng phương Tây)** |
-| 2 | People & Culture | (A) Obscure/historical trades | **Những nghề thủ công & nghề nghiệp lịch sử đã mai một hoặc hiếm gặp (thế kỷ 17–19)** |
+| 1 | Objects & Arts | (A) Folk/percussion instruments | **Nhạc cụ (những loại ít người nghĩ tới ngoài đàn, trống quen thuộc)** |
+| 2 | People & Culture | (A) Obscure/historical trades | **Nghề nghiệp (những nghề có thật nhưng ít người nhắc đến)** |
+
+### Day 3 — 2026-12-23 *(Batch: Category 5, 6)*
+- Google Doc: `Day 3` (ID: `1dtCEXH_xF6qeBlpsXgq_TtPKpuPHmyo-lZJYmIloWdo`) — https://docs.google.com/document/d/1dtCEXH_xF6qeBlpsXgq_TtPKpuPHmyo-lZJYmIloWdo/edit
+
+| # | Category | Sub-angle | Topic cụ thể |
+|---|----------|-----------|--------------|
+| 1 | Anatomy & Medicine | (A) Small bones | **Các xương nhỏ & xương ít người biết trong cơ thể người (xương tai giữa, xương cổ tay/cổ chân, xương vừng)** |
+| 2 | Film & TV | (A) Cannes/foreign Oscar winners | **Phim quốc tế thắng giải Cành cọ vàng (Palme d'Or) hoặc Oscar Phim quốc tế xuất sắc nhất** |
 
