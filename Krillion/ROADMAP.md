@@ -45,3 +45,12 @@
 |---|----------|-----------|--------------|
 | 1 | Nature & Wildlife | (A) Australia/Madagascar endemic | **Động vật có túi & thú đơn huyệt đặc hữu ít người biết của Úc** |
 | 2 | Food & Drink | (A) SEA tropical fruits | **Các loại trái cây nhiệt đới Đông Nam Á hiếm / đặc sản bản địa** |
+
+### Day 2 — 2026-12-23 *(Batch: Category 3, 4)*
+- Google Doc: *Chưa tải lên Google Drive (cần kết nối plugin `gdrive`)*
+
+| # | Category | Sub-angle | Topic cụ thể |
+|---|----------|-----------|--------------|
+| 1 | Objects & Arts | (A) Folk/percussion instruments | **Nhạc cụ gõ dân gian truyền thống ít người biết (ngoài dàn giao hưởng phương Tây)** |
+| 2 | People & Culture | (A) Obscure/historical trades | **Những nghề thủ công & nghề nghiệp lịch sử đã mai một hoặc hiếm gặp (thế kỷ 17–19)** |
+
